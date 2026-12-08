@@ -41,7 +41,7 @@ css:
 
 <div class="paper-entry" markdown="1">
 
-<b>[Common-Value Fixed-Equity Auctions under Induced Risk Aversion](https://zacharybreig.com/papers/CVFE.pdf)</b> (with [Diego Carrasco Novoa](https://sites.google.com/view/dcarrasco/) and [Allan Hern&aacute;ndez-Chanto](https://sites.google.com/site/aherchanto)) [Pre-registration](https://www.socialscienceregistry.org/trials/16839) &middot; [PAP](https://www.socialscienceregistry.org/versions/317389/docs/version/document) <br>
+<b>[Common-Value Fixed-Equity Auctions: Inducing Risk-Averse Bidding in the Lab](https://zacharybreig.com/papers/CVFE.pdf)</b> (with [Diego Carrasco Novoa](https://sites.google.com/view/dcarrasco/) and [Allan Hern&aacute;ndez-Chanto](https://sites.google.com/site/aherchanto)) [Pre-registration](https://www.socialscienceregistry.org/trials/16839) &middot; [PAP](https://www.socialscienceregistry.org/versions/317389/docs/version/document) <br>
 
 </div>
 
